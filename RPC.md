@@ -1,14 +1,14 @@
 Caller:
 
 ```lua
-Network.call(g_network, connection, "test", "arg")
+Network.call(g_network, connection, "function_name", "arg0_value")
 ```
 
 Callee:
 
 ```lua
 Network.RPCFunctions = {
-	test = function(arg)
+	function_name = function(arg)
 		Engine.logError("RPC " .. tostring(arg))
 	end
 }
