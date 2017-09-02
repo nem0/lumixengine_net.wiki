@@ -1,6 +1,6 @@
 ## Caller
 
-Connection must be initialized by [Low-level API](https://github.com/nem0/lumixengine_net/wiki/Low-level-API) first 
+Connection must be initialized with [Low-level API](https://github.com/nem0/lumixengine_net/wiki/Low-level-API) first 
 
 ```lua
 Network.call(g_network, connection, "function_name", "arg0_value")
