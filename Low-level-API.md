@@ -4,8 +4,7 @@ Create server
 ```lua
 local port = 1234
 local max_clients = 1
-local channel_num = 2
-Network.createServer(g_network, port, max_clients, channel_num)
+Network.createServer(g_network, port, max_clients)
 ```
 
 Set callback
@@ -20,14 +19,12 @@ Connect to server
 
 ```lua
 local port = 1234
-local channel_num = 2
-connection = Network.connect(g_network, "localhost", port, channel_num)
+connection = Network.connect(g_network, "localhost", port)
 ```
 
 Send string message
 
 ```lua
 local reliable = true
-local channel = 0
-Network.sendString(g_network, connection, channel, "test", reliable)
+Network.sendString(g_network, connection, "test", reliable)
 ```
